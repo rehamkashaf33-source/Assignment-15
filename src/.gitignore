@@ -1,0 +1,6 @@
+cd src
+echo node_modules/ > .gitignore
+echo dist/ >> .gitignore
+echo *.js >> .gitignore
+echo *.map >> .gitignore
+echo *.d.ts >> .gitignore
